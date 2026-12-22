@@ -60,6 +60,9 @@ Projects purpose-built for AI agent sandboxing. These platforms provide managed 
 - **[Microsandbox](https://github.com/zerocore-ai/microsandbox)** - Self-hosted microVM sandboxes for AI agents with MCP integration. `stars: 4.8k` `Rust`
   - Uses libkrun microVMs. Sub-200ms boot. Built-in MCP server. Self-hosted alternative to E2B.
 
+- **[LibreSBX](https://github.com/lirazsiri/libresbx)** - Python CLI for persistent local microVMs built on Microsandbox. `stars: 3` `Python`
+  - Claude Code, Codex and OpenCode work on private Git copies. Guest commits are fetched for review and supported provider logins use host-side credential substitution.
+
 - **[AIO Sandbox](https://github.com/agent-infra/sandbox)** - All-in-one Docker sandbox with Browser, Shell, File, MCP, and VS Code Server for AI agents. `stars: 2.6k` `Python/TypeScript/Go`
   - SDKs in Python/TS/Go. MCP-compatible APIs. Comprehensive agent environment in a single container.
 
