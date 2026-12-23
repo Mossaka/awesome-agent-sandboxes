@@ -51,6 +51,9 @@ Projects purpose-built for AI agent sandboxing. These platforms provide managed 
 
 ### Open Source
 
+- **[BoxLite](https://github.com/boxlite-ai/boxlite)** - Embed local microVMs in an agent application to run generated code. `stars: 2.8k` `TypeScript`
+  - The host application controls the sandbox lifecycle on its own infrastructure.
+
 - **[Daytona](https://github.com/daytonaio/daytona)** - Secure and elastic infrastructure for running AI-generated code. `stars: 60.4k` `Go`
   - Pivoted to AI agent infra (Feb 2025). $24M Series A. Sub-90ms sandbox creation. Used by LangChain, Turing, Writer.
 
