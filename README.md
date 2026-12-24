@@ -316,6 +316,9 @@ Network-layer controls for AI agents — egress filtering, credential injection,
 - **[Invariant Gateway](https://github.com/invariantlabs-ai/invariant-gateway)** - LLM proxy for observing and enforcing guardrails on AI agent requests. `stars: 66` `TypeScript`
   - Traces all agent-LLM interactions. Evaluates security rules on each request. Companion to Invariant Guardrails (`stars: 389`).
 
+- **[airgap](https://github.com/dhruvil-codes/airgap)** - Open-source MCP server and CLI that runs coding-agent commands in disposable cloud microVMs, with a separate pull request workflow that checks PR text and changed dependency manifests before testing. `stars: 34` `Rust`
+  - Supports Claude Code, Cursor, VS Code, and Factory Droid across selectable backends (GMI AgentBox default, E2B, Docker, Podman, Daytona, Runloop, Blaxel, Vercel, SSH). `airgap_verify_pr` bundles prompt-injection scanning and manifest auditing; `airgap_sandbox_run` runs standalone commands without those PR checks.
+
 ### eBPF Agent Monitoring
 
 - **[AgentSight](https://github.com/eunomia-bpf/agentsight)** - Zero-instrumentation AI agent observability using eBPF. `stars: 209` `C/Go`
